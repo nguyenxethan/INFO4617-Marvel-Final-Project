@@ -57,7 +57,7 @@ My presentation and written analysis mainly focus on the first and fourth visual
 - Box office revenue had a correlation of 0.38 with article size.
 - Movie ratings had a correlation of 0.44 with article size.
 
-Overall, movies with larger budgets and higher revenues generally tend to have larger Wikipedia articles. However, financial success is not the only factor that influences how much content is written about a movie.
+Overall, movies with larger budgets and higher revenues tend to have larger Wikipedia articles. However, financial success is not the only factor that influences how much content is written about a movie.
 
 ## Limitations
 
