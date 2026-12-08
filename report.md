@@ -228,3 +228,7 @@ I'm glad I ended up adding Wikipedia to my original project because it gave me m
 - [The Movie Database (TMDB)](https://www.themoviedb.org/) - Movie titles, release dates, production budgets, box office revenues, and ratings.
 - [Wikipedia API](https://en.wikipedia.org/w/api.php) - Wikipedia article titles and article sizes for the 37 MCU movies.
 - Final project Jupyter notebook and collected MCU movie dataset.
+
+## AI Use Disclosure
+
+Throughout this project, I used chat to help with debugging my code, troubleshooting API errors, and understanding certain parts of the data collection process. I reviewed the code, visualizations, and written analysis to make sure I understood the process and that everything accurately reflected my project.
